@@ -1,0 +1,42 @@
+{
+  "name": "visa-pdf-preflight",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT offline CLI to check PDFs for hidden encryption/XFA locks, unsafe upload filenames, and published myUSCIS (12 MB), Canada IRCC (4 MB), and Australia ImmiAccount (5 MB / 500 KB) limits.",
+  "type": "module",
+  "main": "./src/preflight.mjs",
+  "bin": {
+    "visa-pdf-preflight": "./bin/visa-pdf-preflight.mjs"
+  },
+  "scripts": {
+    "test": "node ./test/preflight.test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "preflight",
+    "myuscis",
+    "ircc",
+    "immiaccount",
+    "visa",
+    "encryption",
+    "privacy"
+  ],
+  "author": "SpousePacket <hello@spousepacket.com> (https://spousepacket.com)",
+  "license": "MIT",
+  "homepage": "https://spousepacket.com/tools/visa-pdf-preflight-scanner",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jason11758/visa-pdf-preflight.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jason11758/visa-pdf-preflight/issues"
+  }
+}
